@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #0b1117; }
+    main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); width: 100vw; height: 100vh; }
+    canvas { display: block; width: 100%; height: 100%; min-width: 0; min-height: 0; }
+    #camera { background: #0b1117; }
+    #hugo { background: radial-gradient(circle at 50% 43%, #1f3540, #0e1921 68%); }
+  </style>
+</head>
+<body>
+  <main><canvas id="camera"></canvas><canvas id="hugo"></canvas></main>
+  <script type="module" src="/display.js"></script>
+</body>
+</html>

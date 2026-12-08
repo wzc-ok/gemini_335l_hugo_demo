@@ -1,0 +1,36 @@
+# Python environments and local SDK installations
+.venv/
+venv/
+.runtime/
+.downloads/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+*.egg-info/
+build/
+dist/
+
+# Runtime logs and recordings
+Log/
+logs/
+*.log
+recordings/*
+!recordings/.gitkeep
+
+# Local editor settings and credentials
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+Thumbs.db
+.DS_Store
+
+# Artwork authoring files are kept outside the public snapshot
+assets/avatar/hugo/review/
+assets/avatar/hugo/animation_poc/extra_actions/
+assets/avatar/hugo/animation_poc/wave_screen_left/source/
+assets/avatar/hugo/animation_poc/wave_screen_left/shoulder_repair/

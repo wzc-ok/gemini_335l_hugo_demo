@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hugo 实时动作验证</title>
+  <style>
+    :root { color-scheme: dark; font-family: "Microsoft YaHei", "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #eaf4f4; background: #090f14; }
+    header { height: 74px; display: flex; align-items: center; justify-content: space-between; padding: 0 30px; border-bottom: 1px solid #27404a; }
+    h1 { margin: 0; font-size: 22px; letter-spacing: .04em; }
+    header p { margin: 5px 0 0; color: #8da9b0; font-size: 13px; }
+    #status { color: #7de0c6; font-size: 14px; }
+    main { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px; height: calc(100vh - 174px); min-height: 420px; }
+    section { position: relative; overflow: hidden; border: 1px solid #29444e; border-radius: 18px; background: #101a21; }
+    section h2 { position: absolute; z-index: 2; top: 16px; left: 18px; margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .08em; color: #b4d4d7; }
+    canvas { display: block; width: 100%; height: 100%; }
+    #camera { object-fit: contain; background: #111c22; }
+    #hugo { background: radial-gradient(circle at 50% 43%, #1f3540, #0e1921 68%); }
+    footer { min-height: 100px; padding: 12px 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; color: #8da9b0; font-size: 13px; }
+    #readout { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    #diagnostics { color: #b4d4d7; font-size: 12px; line-height: 1.5; }
+    #preview-buttons { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+    footer button { background: #1b343d; color: #e4f7f3; border: 1px solid #41616a; border-radius: 9px; padding: 8px 13px; cursor: pointer; white-space: nowrap; }
+    footer button:hover { background: #26505a; }
+    @media (max-width: 800px) { main { grid-template-columns: 1fr; height: auto; } section { height: 43vh; min-height: 280px; } footer { height: auto; padding: 15px; gap: 14px; flex-wrap: wrap; } }
+  </style>
+</head>
+<body>
+  <header><div><h1>HUGO / 动作意图验证</h1><p>镜头覆盖上半身和双手；进入画面、挥手、点赞、OK、向侧面展示与双手举起控制角色</p></div><div id="status">等待摄像头…</div></header>
+  <main>
+    <section><h2>真人 / 骨架输入</h2><canvas id="camera" width="640" height="400"></canvas></section>
+    <section><h2>HUGO / 原画动作预览</h2><canvas id="hugo"></canvas></section>
+  </main>
+  <footer><div id="readout"><span id="telemetry">骨架数据尚未到达</span><span id="diagnostics">等待识别依据…</span></div><div id="preview-buttons"><button id="demo">预览动作</button><button id="celebrate-left">左手转双手</button><button id="present-right">Hugo 右手展示</button><button id="present-left">Hugo 左手展示</button><button id="thumbs-right">Hugo 右手点赞</button><button id="thumbs-left">Hugo 左手点赞</button><button id="ok-right">Hugo 右手 OK</button><button id="ok-left">Hugo 左手 OK</button><button id="peace-right">Hugo 右手剪刀手</button><button id="peace-left">Hugo 左手剪刀手</button><button id="peace-both">双手剪刀手</button><button id="ok-both">双手 OK</button><button id="thumbs-both">双手点赞</button><button id="ok-right-thumbs-left">右 OK／左点赞</button><button id="thumbs-right-ok-left">右点赞／左 OK</button></div></footer>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

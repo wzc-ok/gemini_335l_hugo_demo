@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "canvas_size": [
+    480,
+    720
+  ],
+  "anchors": {
+    "neck": [
+      240,
+      278
+    ],
+    "pelvis": [
+      240,
+      566
+    ],
+    "right_shoulder": [
+      157,
+      330
+    ],
+    "right_elbow": [
+      111,
+      407
+    ],
+    "right_wrist": [
+      66,
+      484
+    ],
+    "left_shoulder": [
+      323,
+      330
+    ],
+    "left_elbow": [
+      369,
+      407
+    ],
+    "left_wrist": [
+      414,
+      484
+    ],
+    "right_hip": [
+      195,
+      558
+    ],
+    "right_ankle": [
+      172,
+      686
+    ],
+    "left_hip": [
+      285,
+      558
+    ],
+    "left_ankle": [
+      308,
+      686
+    ]
+  },
+  "parts": {
+    "right_leg": {
+      "file": "layers/right_leg.png",
+      "bbox": [
+        136,
+        529,
+        250,
+        669
+      ],
+      "pivot": [
+        59,
+        29
+      ],
+      "rest_pivot": [
+        195,
+        558
+      ],
+      "rest_tip": [
+        172,
+        686
+      ],
+      "z": 0
+    },
+    "left_leg": {
+      "file": "layers/left_leg.png",
+      "bbox": [
+        231,
+        529,
+        354,
+        669
+      ],
+      "pivot": [
+        54,
+        29
+      ],
+      "rest_pivot": [
+        285,
+        558
+      ],
+      "rest_tip": [
+        308,
+        686
+      ],
+      "z": 1
+    },
+    "right_shoulder_socket": {
+      "file": "layers/right_shoulder_socket.png",
+      "bbox": [
+        123,
+        296,
+        192,
+        365
+      ],
+      "pivot": [
+        34,
+        34
+      ],
+      "rest_pivot": [
+        157,
+        330
+      ],
+      "rest_tip": [
+        157,
+        280
+      ],
+      "z": 1
+    },
+    "left_shoulder_socket": {
+      "file": "layers/left_shoulder_socket.png",
+      "bbox": [
+        289,
+        296,
+        358,
+        365
+      ],
+      "pivot": [
+        34,
+        34
+      ],
+      "rest_pivot": [
+        323,
+        330
+      ],
+      "rest_tip": [
+        323,
+        280
+      ],
+      "z": 1
+    },
+    "right_upper_arm": {
+      "file": "layers/right_upper_arm.png",
+      "bbox": [
+        77,
+        296,
+        192,
+        427
+      ],
+      "pivot": [
+        80,
+        34
+      ],
+      "rest_pivot": [
+        157,
+        330
+      ],
+      "rest_tip": [
+        111,
+        407
+      ],
+      "z": 2
+    },
+    "left_upper_arm": {
+      "file": "layers/left_upper_arm.png",
+      "bbox": [
+        289,
+        296,
+        404,
+        427
+      ],
+      "pivot": [
+        34,
+        34
+      ],
+      "rest_pivot": [
+        323,
+        330
+      ],
+      "rest_tip": [
+        369,
+        407
+      ],
+      "z": 2
+    },
+    "right_forearm": {
+      "file": "layers/right_forearm.png",
+      "bbox": [
+        31,
+        378,
+        141,
+        497
+      ],
+      "pivot": [
+        80,
+        29
+      ],
+      "rest_pivot": [
+        111,
+        407
+      ],
+      "rest_tip": [
+        66,
+        484
+      ],
+      "z": 3
+    },
+    "left_forearm": {
+      "file": "layers/left_forearm.png",
+      "bbox": [
+        340,
+        378,
+        450,
+        497
+      ],
+      "pivot": [
+        29,
+        29
+      ],
+      "rest_pivot": [
+        369,
+        407
+      ],
+      "rest_tip": [
+        414,
+        484
+      ],
+      "z": 3
+    },
+    "torso": {
+      "file": "layers/torso.png",
+      "bbox": [
+        87,
+        241,
+        351,
+        624
+      ],
+      "pivot": [
+        153,
+        325
+      ],
+      "rest_pivot": [
+        240,
+        566
+      ],
+      "rest_tip": [
+        240,
+        278
+      ],
+      "z": 4
+    },
+    "head": {
+      "file": "layers/head.png",
+      "bbox": [
+        89,
+        54,
+        393,
+        336
+      ],
+      "pivot": [
+        151,
+        224
+      ],
+      "rest_pivot": [
+        240,
+        278
+      ],
+      "rest_tip": [
+        240,
+        122
+      ],
+      "z": 5
+    }
+  }
+}

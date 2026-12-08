@@ -1,0 +1,148 @@
+{
+  "type": "full_body_frame_animation_prototype",
+  "canvas_size": [
+    480,
+    720
+  ],
+  "screen_side": "left",
+  "sequence": [
+    {
+      "pose": "idle",
+      "file": "frames/idle.png",
+      "duration_ms": 150
+    },
+    {
+      "pose": "raise_early",
+      "file": "frames/raise_early.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "raise_low",
+      "file": "frames/raise_low.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "raise_low_mid",
+      "file": "frames/raise_low_mid.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "raise_mid",
+      "file": "frames/raise_mid.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "raise_mid_high",
+      "file": "frames/raise_mid_high.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "wave_in",
+      "file": "frames/wave_in.png",
+      "duration_ms": 80
+    },
+    {
+      "pose": "wave_center",
+      "file": "frames/wave_center.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "wave_out",
+      "file": "frames/wave_out.png",
+      "duration_ms": 80
+    },
+    {
+      "pose": "wave_center",
+      "file": "frames/wave_center.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "wave_in",
+      "file": "frames/wave_in.png",
+      "duration_ms": 80
+    },
+    {
+      "pose": "wave_center",
+      "file": "frames/wave_center.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "wave_out",
+      "file": "frames/wave_out.png",
+      "duration_ms": 80
+    },
+    {
+      "pose": "wave_center",
+      "file": "frames/wave_center.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "wave_in",
+      "file": "frames/wave_in.png",
+      "duration_ms": 80
+    },
+    {
+      "pose": "raise_mid_high",
+      "file": "frames/raise_mid_high.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "raise_mid",
+      "file": "frames/raise_mid.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "raise_low_mid",
+      "file": "frames/raise_low_mid.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "raise_low",
+      "file": "frames/raise_low.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "raise_early",
+      "file": "frames/raise_early.png",
+      "duration_ms": 60
+    },
+    {
+      "pose": "idle",
+      "file": "frames/idle.png",
+      "duration_ms": 200
+    }
+  ],
+  "extra_poses": {
+    "raise_early_left": "frames/raise_early_left.png",
+    "raise_low_left": "frames/raise_low_left.png",
+    "raise_low_mid_left": "frames/raise_low_mid_left.png",
+    "raise_mid_left": "frames/raise_mid_left.png",
+    "raise_mid_high_left": "frames/raise_mid_high_left.png",
+    "wave_in_left": "frames/wave_in_left.png",
+    "wave_center_left": "frames/wave_center_left.png",
+    "wave_out_left": "frames/wave_out_left.png",
+    "celebrate_low": "frames/celebrate_low.png",
+    "celebrate_mid": "frames/celebrate_mid.png",
+    "celebrate_hold": "frames/celebrate_hold.png",
+    "celebrate_low_left": "frames/celebrate_low_left.png",
+    "celebrate_mid_left": "frames/celebrate_mid_left.png",
+    "present_right": "frames/present_right.png",
+    "present_left": "frames/present_left.png",
+    "thumbs_up_right": "frames/thumbs_up_right.png",
+    "thumbs_up_left": "frames/thumbs_up_left.png",
+    "ok_right": "frames/ok_right.png",
+    "ok_left": "frames/ok_left.png",
+    "ok_both": "frames/ok_both.png",
+    "thumbs_up_both": "frames/thumbs_up_both.png",
+    "ok_right_thumbs_up_left": "frames/ok_right_thumbs_up_left.png",
+    "thumbs_up_right_ok_left": "frames/thumbs_up_right_ok_left.png",
+    "peace_right": "frames/peace_right.png",
+    "peace_left": "frames/peace_left.png",
+    "peace_both": "frames/peace_both.png",
+    "peace_right_ok_left": "frames/peace_right_ok_left.png",
+    "ok_right_peace_left": "frames/ok_right_peace_left.png",
+    "peace_right_thumbs_up_left": "frames/peace_right_thumbs_up_left.png",
+    "thumbs_up_right_peace_left": "frames/thumbs_up_right_peace_left.png"
+  },
+  "notes": "Complete character drawings driven by recognized intent; no rigid joint layers."
+}
