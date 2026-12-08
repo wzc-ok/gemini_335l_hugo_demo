@@ -45,8 +45,8 @@ Hugo 采用手势触发的姿势动画。身体 3D 估计和手部图像坐标�
 通过仓库页面的 **Code → Download ZIP** 下载并解压，或使用 Git 克隆：
 
 ```powershell
-git clone https://github.com/wzc-ok/gemini-335l-hugo-demo.git
-cd gemini-335l-hugo-demo
+git clone https://github.com/wzc-ok/gemini_335l_hugo_demo.git
+cd gemini_335l_hugo_demo
 ```
 
 安装 Python 3.12 后，在项目目录打开 PowerShell：

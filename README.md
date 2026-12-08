@@ -45,8 +45,8 @@ The documented reference machine uses an Intel Core Ultra 5 125H, Intel Arc inte
 Download the repository using **Code → Download ZIP** and extract it, or clone it:
 
 ```powershell
-git clone https://github.com/wzc-ok/gemini-335l-hugo-demo.git
-cd gemini-335l-hugo-demo
+git clone https://github.com/wzc-ok/gemini_335l_hugo_demo.git
+cd gemini_335l_hugo_demo
 ```
 
 Open PowerShell in the project directory. With Python 3.12 installed:
